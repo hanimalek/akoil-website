@@ -10,7 +10,7 @@ Up: [akoil_website_20261227](../ROADMAP.md)
 |---|---|---|
 | en/ |  | 9 |
 | fonts/ |  | 4 |
-| img/ |  | 54 |
+| img/ |  | 45 |
 | tr/ |  | 9 |
 
 ## Files here
